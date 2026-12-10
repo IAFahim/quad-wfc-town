@@ -1,0 +1,188 @@
+{
+  "metadata": {
+    "referenceVersion": "1.0.0",
+    "targetSpec": "Irregular Quad Dual-Grid WFC Town Engine Specification"
+  },
+  "gridConstants": {
+    "hexScale": 12,
+    "hexInvScale": 0.083333336,
+    "hexDistance": 72,
+    "centroidScale": 32,
+    "planeToHex": 8.22,
+    "hexToPlane": 0.1216545,
+    "bitRadius": 10.5109,
+    "bitExtent": 84,
+    "bitMeshVertCount": 300,
+    "relaxIterations": 255,
+    "idealQuadDiagonal": 0.70710678,
+    "idealQuadSideLength": 1.0,
+    "relaxationDamping": 0.4
+  },
+  "worldLimits": {
+    "maxHeightMin": 64,
+    "maxHeightMax": 256,
+    "borderExtentMin": 256,
+    "borderExtentMax": 512,
+    "genExtent": 96,
+    "maxVertsCount": 65535,
+    "quadPerShadowMeshCount": 16383,
+    "maxActionCount": 999
+  },
+  "symmetryAndOffsets": {
+    "uniqueOrientationCount": 48,
+    "uprightOrientationCount": 8,
+    "voxelMaterialCount": 15,
+    "arbitraryGroundOffset": 0.2,
+    "arbitraryWaterOffset": -0.1
+  },
+  "enums": {
+    "VoxelType": {
+      "Red": 0,
+      "Green": 1,
+      "Blue": 2,
+      "Yellow": 3,
+      "Color4": 4,
+      "Color5": 5,
+      "Color6": 6,
+      "Color7": 7,
+      "Color8": 8,
+      "Color9": 9,
+      "Color10": 10,
+      "Color11": 11,
+      "Color12": 12,
+      "Color13": 13,
+      "Color14": 14,
+      "Ground": 15,
+      "Any": 16,
+      "Water": 17,
+      "Empty": 18
+    },
+    "MaterialType": {
+      "None": 0,
+      "Ground": 1,
+      "Dirt": 2,
+      "Water": 3
+    },
+    "CornerState": {
+      "Unknown": 0,
+      "Outside": 1,
+      "Inside": 2
+    }
+  },
+  "propsAndBaking": {
+    "propByteToAngle": 1.40625,
+    "propAngleToByte": 0.7111111,
+    "propChunkSize": 2.0,
+    "propChunkHalfSize": 1.0,
+    "propChunkInvSize": 0.5,
+    "aoTexSize": 2048,
+    "aoTexelSize": 0.00048828125,
+    "shadowMeshMaxVertCount": 65532,
+    "shadowWindowSizeX": 32,
+    "shadowWindowSizeY": 32
+  },
+  "palette": {
+    "voxelColors": [
+      { "index": 0, "name": "Red", "hex": "#EC4444" },
+      { "index": 1, "name": "Green", "hex": "#F38D5B" },
+      { "index": 2, "name": "Blue", "hex": "#F3D666" },
+      { "index": 3, "name": "Yellow", "hex": "#D9E976" },
+      { "index": 4, "name": "Color4", "hex": "#ACC37C" },
+      { "index": 5, "name": "Color5", "hex": "#84D662" },
+      { "index": 6, "name": "Color6", "hex": "#45CF70" },
+      { "index": 7, "name": "Color7", "hex": "#49C8A5" },
+      { "index": 8, "name": "Color8", "hex": "#49BACF" },
+      { "index": 9, "name": "Color9", "hex": "#539AFF" },
+      { "index": 10, "name": "Color10", "hex": "#7279CF" },
+      { "index": 11, "name": "Color11", "hex": "#B95775" },
+      { "index": 12, "name": "Color12", "hex": "#CFAA8C" },
+      { "index": 13, "name": "Color13", "hex": "#B2A49D" },
+      { "index": 14, "name": "Color14", "hex": "#DEDEDE" }
+    ],
+    "environmentColors": {
+      "backgroundColor": "#659AA1",
+      "grassColor": "#678070",
+      "roofColor": "#DB8E60",
+      "plateColor": "#9E4E4A",
+      "stoneColor": "#A6A6A6"
+    }
+  },
+  "builtInLibraryScale": {
+    "customGridPatches": {
+      "total": 40,
+      "subdivisionBreakdown": {
+        "subdiv0_pureQuad": 21,
+        "subdiv1_triAndQuad": 15,
+        "subdiv2": 3,
+        "subdiv3_sixTriangles": 1
+      },
+      "weightedGenericEntries": 70
+    },
+    "moduleLibrary": {
+      "structuralModules": 2094,
+      "structuralCostRange": [-32768, 60],
+      "structuralMeshRefs": 10421,
+      "structuralPropRefs": 229,
+      "structuralDecorRefs": 25861,
+      "decorModules": 131,
+      "decorCostRange": [-160, 6],
+      "decorMeshRefs": 47,
+      "decorPropRefs": 186,
+      "canonicalCornerLookups": 4773,
+      "totalOrientedCandidates": 59345,
+      "averageCandidatesPerLookup": 12.4,
+      "maxCandidatesPerLookup": 740,
+      "emptyQubeCandidates": 201,
+      "uniqueSideProfiles": 14679,
+      "canonicalModuleMeshes": 904,
+      "waterSides": 2
+    }
+  },
+  "builtInMaterials": [
+    "House", "HouseMirror", "HouseOutline", "Window", "Door",
+    "Ground", "Water", "WaterShadow", "Sandbank", "Fence",
+    "Prop", "Plants", "Carnival", "Hole0", "Grid",
+    "Border", "Voxel", "HoverHighlight", "Shade", "Bird",
+    "Feathers", "Debris", "Dust", "Splash", "ColorPick",
+    "FlipVertically", "NoAlphaBlit", "VignetteOverlay"
+  ],
+  "builtInPropCategories": {
+    "doors": [
+      "Door_0", "Door_1", "Door_2", "Door_Church",
+      "Door_Store", "Door_Seaside", "Door_Platform", "Door_Awkward"
+    ],
+    "windows": [
+      "Window_1x1", "Window_1x1_Diagonal", "Window_2x1", "Window_2x2",
+      "Window_2x2_Bottom", "Window_2x2_Diagonal", "Window_2x3", "Window_Store"
+    ],
+    "rooftopAndSpires": [
+      "Spire_0", "Spire_1", "Spire_2", "Spire_3",
+      "Lighthouse", "Clock", "Hook", "Hatch",
+      "ArchRoofLight", "DoorWallLight", "WallLanternLight"
+    ],
+    "courtyardAndGarden": [
+      "Bench", "Table", "Chair", "LawnFlowers_0", "LawnFlowers_1", "LawnFlowers_2",
+      "Plant_0", "Plant_1", "Plant_2", "Plant_3", "PlantGroup_0", "PlantGroup_2", "PlantGroup_3",
+      "Pot_0", "Pot_1", "Pot_2", "GrowBox", "GardenSculpture",
+      "Beehive", "Birdhouse_0", "Birdhouse_1", "Birdhouse_2",
+      "Wellingtons", "Spade", "Rake", "Mailbox", "Manhole_4", "Manhole_5", "Bin", "ElectricBox"
+    ],
+    "seasideAndDocks": [
+      "LifeRing", "PlatformLadder", "SeasideLadder", "Binoculars",
+      "Railing", "Step_0", "Step_1", "FuelTank"
+    ],
+    "floatingIslandPropellers": [
+      "Propeller_Left", "Propeller_Right", "Propeller_Down_Left", "Propeller_Down_Right",
+      "Propeller_Support_Left", "Propeller_Support_Right",
+      "Propeller_SupportSide_Left", "Propeller_SupportSide_Right",
+      "PropellerWaterSplash"
+    ],
+    "wires": [
+      "ItalianWire", "ItalianAnchor", "CarnivalWire", "CarnivalAnchor"
+    ],
+    "ambientLife": [
+      "Bird", "BirdLanding_Precise", "BirdLanding_VariedZ", "BirdLanding_VariedBoth",
+      "Butterfly", "ButterflyLanding"
+    ]
+  }
+}

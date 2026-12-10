@@ -1,0 +1,8 @@
+bin/
+obj/
+output/
+.vs/
+*.user
+.DS_Store
+*.suo
+*.tmp

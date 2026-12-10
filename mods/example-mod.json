@@ -1,0 +1,52 @@
+{
+  "modId": "nordic-harbor-pack",
+  "version": "1.0.0",
+  "paletteOverrides": {
+    "voxelColorOverrides": {
+      "0": "#D94B38",
+      "10": "#4E6E8E"
+    },
+    "roofColor": "#5E7B8C",
+    "grassColor": "#5A7D65"
+  },
+  "costOverrides": [
+    {
+      "modulePrefix": "Courtyard_Grass",
+      "costDelta": -5
+    },
+    {
+      "modulePrefix": "Overhang_Arch",
+      "costDelta": -2
+    }
+  ],
+  "customDecors": [
+    {
+      "name": "Mod_WindmillDecor",
+      "cost": -10,
+      "overlapTag": "RoofFeature",
+      "targetModulePrefix": "House_",
+      "requireRoof": true,
+      "materialName": "Prop",
+      "boxMin": [ -0.14, 1.08, -0.14 ],
+      "boxMax": [ 0.14, 1.62, 0.14 ],
+      "attachedProp": {
+        "propName": "Mod_WindmillBlades",
+        "localPos01": [ 0.5, 1.45, 0.5 ],
+        "rotationByte": 32,
+        "cornerIndex": 0,
+        "priorityAdd": 12
+      }
+    }
+  ],
+  "customProps": [
+    {
+      "targetModulePrefix": "House_",
+      "requireRoof": true,
+      "propName": "Mod_RoofFlag",
+      "localPos01": [ 0.5, 1.18, 0.5 ],
+      "rotationByte": 64,
+      "cornerIndex": 0,
+      "priorityAdd": 15
+    }
+  ]
+}
